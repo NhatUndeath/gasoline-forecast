@@ -1,0 +1,26 @@
+# Downloaded Petrolimex release images (~37 MB, re-downloaded by 1_collect_data.py)
+data/img/
+
+# Temporary list of image paths written by 1_collect_data.py for ocr.ps1
+data/ocr_list.txt
+
+# Python / tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local settings (none are used by this project; kept out just in case)
+.env
+.env.*
+*.key
+*.pem
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

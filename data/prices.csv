@@ -1,0 +1,114 @@
+date,time,price_vnd,product,method,source_url
+2025-01-02,15:00,20740,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-02-01-2025.html
+2025-01-09,15:00,21010,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-09-01-2025.html
+2025-01-16,15:00,21220,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-16-01-2025.html
+2025-01-23,15:00,21140,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-23-01-2025.html
+2025-02-01,15:00,21000,RON 95-III,read by eye from the release image,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-01-02-2025.html
+2025-02-06,15:00,20920,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-06-02-2025.html
+2025-02-13,15:00,21070,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-13-02-2025.html
+2025-02-20,15:00,21330,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-20-02-2025.html
+2025-02-27,15:00,21110,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-27-02-2025.html
+2025-03-06,15:00,20400,RON 95-III,"MOIT ceiling 20,402 rounded down to 10 VND",https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-06-03-2025.html
+2025-03-13,15:00,19640,RON 95-III,"MOIT ceiling 19,649 rounded down to 10 VND",https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-13-03-2025.html
+2025-03-20,15:00,20080,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-20-03-2025.html
+2025-03-27,15:00,20420,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-27-03-2025.html
+2025-04-03,15:00,20910,RON 95-III,"MOIT ceiling 20,919 rounded down to 10 VND",https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-4-2025.html
+2025-04-10,15:00,19200,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-04-2025.html
+2025-04-17,15:00,18850,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-04-2025.html
+2025-04-24,15:00,19630,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-24-04-2025.html
+2025-05-05,15:00,19580,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-05-2025.html
+2025-05-08,15:00,19170,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-08-05-2025.html
+2025-05-15,15:00,19590,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-15-05-2025.html
+2025-05-22,15:00,19530,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-22-05-2025.html
+2025-05-29,15:00,19560,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-05-2025.html
+2025-06-05,15:00,19690,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-6-2025.html
+2025-06-12,15:00,19960,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-12-6-2025.html
+2025-06-19,15:00,21240,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-19-6-2025.html
+2025-06-26,15:00,21500,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-6-2025.html
+2025-07-01,00:00,21110,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-01-7-2025.html
+2025-07-03,15:00,19900,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-7-2025.html
+2025-07-10,15:00,20090,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-7-2025.html
+2025-07-17,15:00,19920,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-7-2025.html
+2025-07-24,15:00,19700,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-24-7-2025.html
+2025-07-31,15:00,19840,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-31-7-2025.html
+2025-08-07,15:00,20070,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-07-8-2025.html
+2025-08-14,15:00,19880,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-14-8-2025.html
+2025-08-21,15:00,20090,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-21-8-2025.html
+2025-08-28,15:00,20360,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-28-8-2025.html
+2025-09-04,15:00,20430,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-04-9-2025.html
+2025-09-11,15:00,20400,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-11-9-2025.html
+2025-09-18,15:00,20600,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-18-9-2025.html
+2025-09-25,15:00,20160,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-25-9-2025.html
+2025-10-02,15:00,20200,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-02-10-2025.html
+2025-10-09,15:00,19720,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-09-10-2025.html
+2025-10-16,15:00,19900,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-16-10-2025.html
+2025-10-23,15:00,19720,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-23-10-2025.html
+2025-10-30,15:00,20480,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-30-10-2025.html
+2025-11-06,15:00,20410,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-06-11-2025.html
+2025-11-13,15:00,20570,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-13-11-2025.html
+2025-11-20,15:00,20540,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-20-11-2025.html
+2025-11-27,15:00,20000,RON 95-III,read from the 2nd image (1st image is a logo),https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-27-11-2025.html
+2025-12-04,15:00,20460,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-04-12-2025.html
+2025-12-11,15:00,20080,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-11-12-2025.html
+2025-12-18,15:00,19620,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-18-12-2025.html
+2025-12-25,15:00,19000,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-25-12-2025.html
+2025-12-31,15:00,18910,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-31-12-2025.html
+2026-01-08,15:00,18560,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-08-01-2026.html
+2026-01-15,15:00,18710,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-15-01-2026.html
+2026-01-22,15:00,18630,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-22-01-2026.html
+2026-01-29,15:00,18840,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-01-2026.html
+2026-02-05,15:00,18880,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-02-2026.html
+2026-02-12,15:00,19290,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-12-02-2026.html
+2026-02-20,15:00,19150,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-20-02-2026.html
+2026-02-26,15:00,20150,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-02-2026.html
+2026-03-05,15:00,22340,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-03-2026.html
+2026-03-07,15:00,27040,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-07-3-2026.html
+2026-03-10,23:45,29120,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-23-gio-45-phut-ngay-10-3-2026.html
+2026-03-11,22:00,25240,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-22-gio-00-phut-ngay-11-3-2026.html
+2026-03-12,22:00,25570,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-22-gio-00-phut-ngay-12-3-2026.html
+2026-03-19,23:00,30690,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-23-gio-00-phut-ngay-19-3-2026.html
+2026-03-24,23:00,33840,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-23-gio-00-phut-ngay-24-3-2026.html
+2026-03-25,14:00,29950,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-14-gio-00-phut-ngay-25-3-2026.html
+2026-03-27,00:00,24330,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-24-gio-00-phut-ngay-26-3-2026.html
+2026-04-02,23:30,25150,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-23-gio-30-phut-ngay-02-4-2026.html
+2026-04-03,23:45,26970,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-23-gio-45-phut-ngay-03-4-2026.html
+2026-04-08,15:30,26530,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-30-phut-ngay-08-4-2026.html
+2026-04-09,15:30,23540,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-30-phut-ngay-09-4-2026.html
+2026-04-16,00:00,23760,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-16-4-2026.html
+2026-04-21,16:00,23040,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-16-gio-00-phut-ngay-21-4-2026.html
+2026-04-23,15:00,22880,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-23-4-2026.html
+2026-04-29,15:00,23750,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-4-2026.html
+2026-05-07,15:00,24350,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-07-5-2026.html
+2026-05-14,15:00,24070,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-14-5-2026.html
+2026-05-21,15:00,25540,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-21-5-2026.html
+2026-05-28,15:00,24150,RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-28-5-2026.html
+2026-06-04,15:00,22330,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-04-6-2026.html
+2026-06-11,15:00,22060,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-11-6-2026.html
+2026-06-18,15:00,20750,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-18-6-2026.html
+2026-06-25,15:00,19910,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-25-6-2026.html
+2026-07-01,00:00,21200,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-01-7-2026.html
+2026-07-02,16:00,20410,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-16-gio-00-phut-ngay-02-7-2026.html
+2026-07-09,15:00,20000,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-09-7-2026.html
+2026-07-16,15:00,20550,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-16-7-2026.html
+2026-07-23,15:00,21430,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-23-7-2026.html
+2026-07-30,15:00,22850,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-30-7-2026.html
+2026-08-06,15:00,22320,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-06-8-2026.html
+2026-08-13,15:00,22110,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-13-8-2026.html
+2026-08-20,15:00,22660,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-20-8-2026.html
+2026-08-27,15:00,22600,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-27-8-2026.html
+2026-09-03,15:00,23270,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-9-2026.html
+2026-09-10,15:00,24230,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-9-2026.html
+2026-09-17,15:00,25630,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-9-2026.html
+2026-09-24,15:00,27080,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-24-9-2026.html
+2026-10-01,15:00,27180,E10 RON 95-III,read by eye from the release image,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-01-10-2026.html
+2026-10-08,15:00,28250,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-08-10-2026.html
+2026-10-22,15:00,24910,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-22-10-2026.html
+2026-10-29,15:00,25730,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-29-10-2026.html
+2026-11-01,00:00,24150,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-00-gio-00-phut-ngay-01-11-2026.html
+2026-11-03,22:00,23230,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-22-gio-00-phut-ngay-03-11-2026.html
+2026-11-05,15:00,21150,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-05-11-2026.html
+2026-11-12,15:00,19840,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-12-11-2026.html
+2026-11-19,15:00,19100,E10 RON 95-III,read by eye from the release image,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-19-11-2026.html
+2026-11-26,15:00,19050,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html
+2026-12-03,15:00,18580,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html
+2026-12-10,15:00,18730,E10 RON 95-III,OCR,https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html

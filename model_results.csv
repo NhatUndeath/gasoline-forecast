@@ -1,0 +1,8 @@
+model,framing,setting,val_mae,test_mae
+Baseline (no change),-,-,719.0,1031.0
+Decision Tree,level,max_depth=4,1139.0,1848.0
+Decision Tree,change,max_depth=5,712.0,1270.0
+K-NN,level,k=15,947.0,2083.0
+K-NN,change,k=10,702.0,964.0
+Random Forest,level,min_samples_leaf=1,950.0,1436.0
+Random Forest,change,min_samples_leaf=1,787.0,1143.0
