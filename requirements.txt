@@ -1,0 +1,9 @@
+# Versions used to produce the committed results (Python 3.11).
+# model_results.csv and forecast_jan2027.csv are reproduced with these versions.
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+requests==2.34.2
+pytest==8.4.2

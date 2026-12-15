@@ -1,5 +1,12 @@
 # Forecasting the Petrolimex E10 RON 95-III price (Region 1) for January 2027
 
+Author: Minh Nhat Pham (student ID 26227494). This is evidence for UTS Assessment 3 (Professional
+Practice in Computing), Goal 4.
+
+**How this repository was made:** the analysis was done on 13/12/2026 without version control.
+The first commit (15/12/2026) is a snapshot of those files. Every later change is in its own
+commit or pull request.
+
 The project has 3 scripts. Run them in order:
 
 | Step | Script | Output |
@@ -9,11 +16,29 @@ The project has 3 scripts. Run them in order:
 | 3. Preprocess + train + forecast | `3_train_predict.py` | `model_results.csv`, `forecast.png`, `forecast_jan2027.csv` |
 
 ```
-pip install pandas matplotlib pillow requests scikit-learn
-python 1_collect_data.py
+pip install -r requirements.txt
+python 1_collect_data.py   # Windows only (OCR); downloads ~37 MB of images
 python 2_plot_trend.py
 python 3_train_predict.py
 ```
+
+Step 1 needs Windows and internet access. Steps 2 and 3 only need `data/prices.csv`, which is in the repository.
+
+### Tests
+
+```
+pip install -r requirements.txt
+python -m pytest -v
+```
+
+The tests in `tests/` check four things:
+
+- the data file is consistent;
+- each OCR price appears in the raw OCR output (`data/ocr.jsonl`) for that release;
+- the weekly series and train/validation/test split have no overlap or look-ahead;
+- re-running step 3 reproduces `model_results.csv` and `forecast_jan2027.csv`.
+
+GitHub Actions runs the tests on every push and pull request (`.github/workflows/tests.yml`).
 
 ## 1. Data: `data/prices.csv`
 
@@ -36,14 +61,17 @@ There is one row per Petrolimex price adjustment: **113 rows**, from 02/01/2025 
     10 VND, which is how Petrolimex sets its price.
 - **Checks:**
   - The 2025 rows matched an earlier, separately checked collection of the same releases (54/54).
+    That earlier collection is not in this repository, so this check cannot be repeated from it.
   - For every 2026 OCR row, Region 2 = Region 1 × 1.02, rounded down to 10 VND (57/57).
+    `tests/test_ocr_source.py` repeats this check on the raw OCR words in `data/ocr.jsonl`.
+- **Not included:** the downloaded release images (`data/img/`, ~37 MB). Step 1 downloads them again.
 - **Product change:** mineral RON 95-III stopped being sold after 28/05/2026, and only
   E10 RON 95-III is sold now. The series therefore continues with E10 RON 95-III.
   While both were sold, E10 was usually 100–600 VND cheaper (up to ~2,400 VND during the March 2026 spike).
 
 ## 2. Trend: `trend.png`
 
-- **2025:** the price was stable, at about 19,000–21,500.
+- **2025:** the price was stable, between 18,850 and 21,500.
 - **March 2026:** a sharp spike, to a peak of 33,840 on 24/03.
 - **October 2026:** a second rise to about 28,000.
 - **December 2026:** back to about 18,700.
@@ -100,8 +128,10 @@ All three models expect a small rise from 18,730 on 10/12/2026 (the last adjustm
 
 - **Barely better than "no change":** only K-NN beats the baseline on test, and only by about 7%.
   The ranking rests on 13 validation and 15 test weeks, so it could change with other periods.
-- **Forecast uncertainty:** the test MAE is ~1,000 VND/litre, so the forecast is only
-  about ±1,000 VND. Prices follow world oil prices, which these models do not see.
+- **Forecast uncertainty:** the test MAE is about 1,000 VND/litre. This is the average one-week-ahead
+  error on the test weeks. It is **not** a ±1,000 VND prediction interval, and no interval was
+  computed. The January forecast is 3–7 weeks ahead, and each predicted week feeds the next, so
+  its error is likely to be larger. Prices follow world oil prices, which these models do not see.
 - **Test weeks were seen before:** the 15 test weeks were looked at during earlier trials, so the test
   MAE is exploratory. A fully independent check needs weeks after 13/12/2026.
 - **Why level is worse is not established.** It is not because the test prices were new to
