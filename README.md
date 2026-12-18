@@ -1,11 +1,6 @@
 # Forecasting the Petrolimex E10 RON 95-III price (Region 1) for January 2027
 
-Author: Minh Nhat Pham (student ID 26227494). This is evidence for UTS Assessment 3 (Professional
-Practice in Computing), Goal 4.
-
-**How this repository was made:** the analysis was done on 13/12/2026 without version control.
-The first commit (15/12/2026) is a snapshot of those files. Every later change is in its own
-commit or pull request.
+Author: Minh Nhat Pham
 
 The project has 3 scripts. Run them in order:
 
